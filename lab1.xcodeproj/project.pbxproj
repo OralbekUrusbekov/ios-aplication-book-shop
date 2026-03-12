@@ -6,8 +6,17 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		336DE4522F5A90AF0090FD4D /* File.txt in Resources */ = {isa = PBXBuildFile; fileRef = 336DE4512F5A90AF0090FD4D /* File.txt */; };
+		336DE45B2F5A90EF0090FD4D /* DetailRow.txt in Resources */ = {isa = PBXBuildFile; fileRef = 336DE45A2F5A90EF0090FD4D /* DetailRow.txt */; };
+		336DE4622F5A910D0090FD4D /* GenreBreakdownView.txt in Resources */ = {isa = PBXBuildFile; fileRef = 336DE4612F5A910D0090FD4D /* GenreBreakdownView.txt */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		336DE4172F5A8B0D0090FD4D /* lab1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = lab1.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		336DE4512F5A90AF0090FD4D /* File.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = File.txt; sourceTree = "<group>"; };
+		336DE45A2F5A90EF0090FD4D /* DetailRow.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = DetailRow.txt; sourceTree = "<group>"; };
+		336DE4612F5A910D0090FD4D /* GenreBreakdownView.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = GenreBreakdownView.txt; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +43,9 @@
 			children = (
 				336DE4192F5A8B0D0090FD4D /* lab1 */,
 				336DE4182F5A8B0D0090FD4D /* Products */,
+				336DE4512F5A90AF0090FD4D /* File.txt */,
+				336DE45A2F5A90EF0090FD4D /* DetailRow.txt */,
+				336DE4612F5A910D0090FD4D /* GenreBreakdownView.txt */,
 			);
 			sourceTree = "<group>";
 		};
@@ -109,6 +121,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				336DE4522F5A90AF0090FD4D /* File.txt in Resources */,
+				336DE4622F5A910D0090FD4D /* GenreBreakdownView.txt in Resources */,
+				336DE45B2F5A90EF0090FD4D /* DetailRow.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
