@@ -4,7 +4,7 @@ import SwiftUI
 struct PersonalLibraryApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainTabView()
         }
     }
 }

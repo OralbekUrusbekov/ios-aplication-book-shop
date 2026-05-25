@@ -1,4 +1,22 @@
-# Xcode
+# ==========================================
+# BookShop Project .gitignore (iOS + Backend)
+# ==========================================
+
+# ------------------------------------------
+# macOS System Files
+# ------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon\r
+._*
+.Spotlight-V100
+.Trashes
+*.icloud
+
+# ------------------------------------------
+# Xcode & iOS Development (SwiftUI / UIKit)
+# ------------------------------------------
 build/
 DerivedData/
 *.xcworkspace
@@ -6,17 +24,19 @@ DerivedData/
 *.xcuserdata
 *.xcuserstate
 *.xcscmblueprint
+*.xcarchive
+*.xctimeline
+playground.xcworkspace
 
-# Swift Package Manager
+# Swift Package Manager (SPM)
 .build/
 Packages/
 Package.resolved
+.swiftpm/
 
-# CocoaPods
+# CocoaPods & Carthage
 Pods/
 Podfile.lock
-
-# Carthage
 Carthage/Build/
 
 # Fastlane
@@ -25,23 +45,61 @@ fastlane/Preview.html
 fastlane/screenshots
 fastlane/test_output
 
-# macOS
-.DS_Store
+# ------------------------------------------
+# Python & FastAPI Backend
+# ------------------------------------------
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
 
-# Logs
-*.log
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
 
-# Temporary files
+# Package configs & caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ------------------------------------------
+# Databases (Local & SQLite)
+# ------------------------------------------
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+books.db
+backend/books.db
+
+# ------------------------------------------
+# Sensitive Environment Variables (Secrets)
+# ------------------------------------------
+.env
+backend/.env
+.env.*
+!.env.example
+
+# ------------------------------------------
+# Media & Dynamic Uploads
+# ------------------------------------------
+uploads/
+backend/uploads/
+/uploads/
+
+# ------------------------------------------
+# Temporary / Editor / Scratch files
+# ------------------------------------------
 *.swp
 *.tmp
 *.temp
-
-# Xcode archives
-*.xcarchive
-
-# Playground
-timeline.xctimeline
-playground.xcworkspace
-
-# SwiftPM
-.swiftpm/
+*.bak
+*~
+*.txt
+# Allow README.md but ignore scratch .txt files in root
+# (like AddBookView.txt, DetailRow.txt, File.txt, GenreBreakdownView.txt)
+/*.txt
